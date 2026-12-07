@@ -1,0 +1,12 @@
+// use prisma-8
+
+model Recipe {
+  id          Int     @id
+  name        String
+  ingredients String
+  directions  String
+  rating      Float?
+  nodeIds     Int[]
+
+  @@map("recipes")
+}
